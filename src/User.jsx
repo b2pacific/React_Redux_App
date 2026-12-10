@@ -5,8 +5,8 @@ export default function User() {
     const profil = useSelector(state => state);
     return (
         <div>
-            <h5>Name -> {profil.name}</h5>
-            <h5>Username -> {profil.username}</h5>
+            <h5>Name -&gt; {profil.name}</h5>
+            <h5>Username -&gt; {profil.username}</h5>
         </div>
     )
 }
@@ -18,8 +18,8 @@ export default function User() {
 //         const profile = useSelector(state => state.profile);
 //         return (
 //             <div>
-//                 <h5>Name -> {profile.name}</h5>
-//                 <h5>Username -> {profile.username}</h5>
+//                 <h5>Name -&gt; {profile.name}</h5>
+//                 <h5>Username -&gt; {profile.username}</h5>
 //             </div>
 //         )
 //     }
